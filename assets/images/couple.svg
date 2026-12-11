@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#F7F1E6"/>
+  <circle cx="400" cy="560" r="250" fill="#EADCC5" opacity="0.7"/>
+  <path d="M118 910 V400 Q400 150 682 400 V910" fill="none" stroke="#D6B36A" stroke-width="5"/>
+  <path d="M146 910 V420 Q400 190 654 420 V910" fill="none" stroke="#681B35" stroke-width="1.4"/>
+  <rect x="124" y="400" width="20" height="510" fill="#4A1026"/>
+  <rect x="656" y="400" width="20" height="510" fill="#4A1026"/>
+  <rect x="130" y="400" width="5" height="510" fill="#D6B36A"/>
+  <rect x="662" y="400" width="5" height="510" fill="#D6B36A"/>
+  <path d="M168 430 Q230 520 292 430 Q360 530 400 455 Q440 530 508 430 Q570 520 632 430 L632 400 Q570 470 508 400 Q440 500 400 420 Q360 500 292 400 Q230 470 168 400 Z" fill="#681B35"/>
+  <path d="M168 408 Q230 478 292 408 Q360 508 400 428 Q440 508 508 408 Q570 478 632 408" fill="none" stroke="#D6B36A" stroke-width="2"/>
+  <!-- marigold swag -->
+  <path d="M230 470 C300 540, 500 540, 570 470" fill="none" stroke="#D6B36A" stroke-width="2"/>
+  <g fill="#D6B36A">
+    <circle cx="250" cy="488" r="7"/>
+    <circle cx="290" cy="512" r="7"/>
+    <circle cx="335" cy="526" r="7"/>
+    <circle cx="385" cy="532" r="7"/>
+    <circle cx="435" cy="526" r="7"/>
+    <circle cx="480" cy="510" r="7"/>
+    <circle cx="525" cy="488" r="7"/>
+  </g>
+  <!-- groom -->
+  <g fill="#4A1026">
+    <ellipse cx="292" cy="575" rx="46" ry="16"/>
+    <circle cx="292" cy="600" r="32"/>
+    <path d="M250 640 C242 690, 236 790, 248 860 H338 C350 790, 344 690, 334 640 Z"/>
+    <path d="M262 860 H322 L316 900 H268 Z"/>
+  </g>
+  <path d="M262 668 H322" stroke="#D6B36A" stroke-width="2"/>
+  <circle cx="292" cy="700" r="2.2" fill="#D6B36A"/>
+  <circle cx="292" cy="728" r="2.2" fill="#D6B36A"/>
+  <circle cx="292" cy="756" r="2.2" fill="#D6B36A"/>
+  <path d="M268 590 C292 572, 316 572, 322 596" fill="none" stroke="#D6B36A" stroke-width="1.5"/>
+  <!-- bride -->
+  <g fill="#4A1026">
+    <circle cx="508" cy="598" r="30"/>
+    <path d="M478 636 C470 650, 468 670, 486 690 H534 C552 668, 546 646, 536 636 Z"/>
+    <path d="M470 690 C430 760, 418 840, 430 900 H600 C608 830, 590 740, 548 690 Z"/>
+    <path d="M500 572 C560 590, 620 650, 636 730 C600 700, 560 640, 520 612 Z"/>
+  </g>
+  <path d="M446 900 H590" stroke="#D6B36A" stroke-width="3"/>
+  <path d="M492 640 C508 648, 524 646, 534 634" fill="none" stroke="#D6B36A" stroke-width="1.6"/>
+  <circle cx="508" cy="626" r="3" fill="none" stroke="#D6B36A" stroke-width="1.3"/>
+  <!-- floor -->
+  <rect x="150" y="900" width="500" height="14" fill="#4A1026"/>
+  <path d="M360 900 l40 46 l40 -46" fill="none" stroke="#D6B36A" stroke-width="1.4"/>
+  <circle cx="400" cy="928" r="4" fill="#D6B36A"/>
+  <!-- diyas -->
+  <path d="M196 860 c18 16 40 16 54 0 c-12 6 -42 6 -54 0z" fill="#D6B36A"/>
+  <path d="M223 858 c3 -16 2 -28 0 -36 c-2 10 -4 22 0 36z" fill="#F3E2B8"/>
+  <path d="M548 860 c18 16 40 16 54 0 c-12 6 -42 6 -54 0z" fill="#D6B36A"/>
+  <path d="M575 858 c3 -16 2 -28 0 -36 c-2 10 -4 22 0 36z" fill="#F3E2B8"/>
+</svg>
