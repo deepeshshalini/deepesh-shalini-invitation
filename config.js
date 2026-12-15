@@ -47,21 +47,22 @@ window.WEDDING_CONFIG = {
    * Leave "" to use the address of the page the guest is viewing
    * (this is what you want after publishing on GitHub Pages).
    */
-  websiteUrl: "",
+  websiteUrl: "https://deepeshshalini.github.io/deepesh-shalini-invitation/",
 
   /*
    * Optional custom WhatsApp text. Leave "" for the default message.
    * Tokens: {{groom}} {{bride}} {{url}}
    */
   shareMessage: [
-    "With immense joy, we invite you to celebrate the wedding of {{groom}} & {{bride}}.",
+    "❤️ You are warmly invited to the wedding of {{groom}} & {{bride}} 💍",
     "",
-    "Date: Tuesday, 09 February 2027",
-    "Venue: Sangam Shri Palace, Dilaura Bypass Road, Satna.",
+    "📅 Tuesday, 09 February 2027",
+    "📍 Sangam Shri Palace, Satna",
     "",
-    "Join us for our wedding celebrations and bless us with your presence.",
+    "Your blessings are our greatest gift 🙏",
+    "Come celebrate forever with us ✨",
     "",
-    "View our wedding invitation:",
+    "💌 Open the invitation",
     "{{url}}",
   ].join("\n"),
 

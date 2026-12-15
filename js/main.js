@@ -802,13 +802,16 @@
         .split("{{url}}").join(url);
     } else {
       message = [
-        `With immense joy, we invite you to celebrate the wedding of ${groom} & ${bride}.`,
+        `❤️ You are warmly invited to the wedding of ${groom} & ${bride} 💍`,
         "",
-        "Your presence and blessings will make our special day even more memorable.",
+        "📅 Tuesday, 09 February 2027",
+        "📍 Sangam Shri Palace, Satna",
         "",
-        "We look forward to celebrating with you!",
+        "Your blessings are our greatest gift 🙏",
+        "Come celebrate forever with us ✨",
         "",
-        `Wedding Invitation: ${url}`,
+        "💌 Open the invitation",
+        url,
       ].join("\n");
     }
     link.href = `https://wa.me/?text=${encodeURIComponent(message)}`;
