@@ -1954,10 +1954,30 @@ html.is-entered .scroll-progress { opacity: 1; }
 
 .festivity--oli { --event: #c9963e; --event-soft: #fff9ef; }
 .festivity--engagement { --event: #6e2438; --event-soft: #fbf6ef; }
-.festivity--mandap { --event: #b42334; --event-soft: #fff3f3; }
-.festivity--mehendi { --event: #1f6b3a; --event-soft: #f3faf5; }
-.festivity--haldi { --event: #d89a12; --event-soft: #fff8e4; }
+.festivity--tilak { --event: #a34b1a; --event-soft: #fff6ef; }
+.festivity--sangeet { --event: #7a3e62; --event-soft: #fbf4f7; }
+.festivity--mandap { --event: #c1121f; --event-soft: #fff1f2; }
+.festivity--mandap .festivity__card {
+  background: linear-gradient(135deg, #fff7f7 0%, #ffd6dc 58%, #fff 100%);
+  border-color: rgba(193, 18, 31, 0.38);
+}
+.festivity--mandap h3 { color: #8f1224; }
+.festivity--mehendi { --event: #1b7a3a; --event-soft: #f1faf4; }
+.festivity--mehendi .festivity__card {
+  background: linear-gradient(135deg, #f7fff9 0%, #c8efd6 58%, #fff 100%);
+  border-color: rgba(27, 122, 58, 0.38);
+}
+.festivity--mehendi h3 { color: #145c32; }
+.festivity--haldi { --event: #6b5b95; --event-soft: #f7f5ff; }
+.festivity--haldi .festivity__card {
+  background: linear-gradient(120deg, #efe7ff 0%, #d9f1ff 52%, #ffffff 100%);
+  border-color: rgba(125, 211, 252, 0.7);
+}
+.festivity--haldi h3 { color: #4c3d8f; }
 .festivity--vivah { --event: #8d1530; --event-soft: #fff4f5; }
+.festivity--matika { --event: #8c6232; --event-soft: #fff8ef; }
+.festivity--ashirwad { --event: #6e2438; --event-soft: #fbf6ef; }
+.festivity--vadhu { --event: #9a4a28; --event-soft: #fff6ef; }
 
 .festivity__fx {
   position: absolute;
@@ -2003,6 +2023,38 @@ html.is-entered .scroll-progress { opacity: 1; }
   font-family: var(--serif);
   font-size: 1.05rem;
   color: #5a4338;
+}
+
+.festivity__dress {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.5rem;
+  margin: 0.7rem 0 0;
+  font-family: var(--serif);
+  font-size: 0.98rem;
+  color: #3d2a28;
+}
+
+.festivity__dress-label {
+  font-family: var(--display);
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--event);
+}
+
+.festivity__swatches {
+  display: inline-flex;
+  gap: 0.28rem;
+}
+
+.festivity__swatch {
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 50%;
+  border: 1px solid rgba(48, 32, 29, 0.22);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.45);
 }
 
 .festivity__panel {

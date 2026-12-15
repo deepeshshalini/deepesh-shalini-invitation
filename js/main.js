@@ -226,6 +226,27 @@
 
       toggle.append(date, title, summary);
 
+      if (event.dressCode && String(event.dressCode).trim()) {
+        const dress = document.createElement("p");
+        dress.className = "festivity__dress";
+        const label = document.createElement("span");
+        label.className = "festivity__dress-label";
+        label.textContent = "Dress code";
+        const swatches = document.createElement("span");
+        swatches.className = "festivity__swatches";
+        swatches.setAttribute("aria-hidden", "true");
+        (Array.isArray(event.dressColors) ? event.dressColors : []).forEach((color) => {
+          const swatch = document.createElement("span");
+          swatch.className = "festivity__swatch";
+          swatch.style.background = String(color);
+          swatches.appendChild(swatch);
+        });
+        const name = document.createElement("span");
+        name.textContent = String(event.dressCode).trim();
+        dress.append(label, swatches, name);
+        toggle.appendChild(dress);
+      }
+
       const panel = document.createElement("div");
       panel.className = "festivity__panel";
       panel.id = panelId;
@@ -300,17 +321,28 @@
   function renderFamilies() {
     const groomParents = [config.groom && config.groom.father, config.groom && config.groom.mother].filter((name) => name && String(name).trim());
     const brideParents = Array.isArray(config.bride && config.bride.parents) ? config.bride.parents.filter((name) => name && String(name).trim()) : [];
+    const groomMembers = groomParents.slice();
+    if (config.groom && config.groom.grandparents && String(config.groom.grandparents).trim()) {
+      groomMembers.push(String(config.groom.grandparents).trim());
+    }
+    const brideMembers = brideParents.slice();
+    if (config.bride && config.bride.grandparents && String(config.bride.grandparents).trim()) {
+      brideMembers.push(String(config.bride.grandparents).trim());
+    }
+    if (config.bride && config.bride.place && String(config.bride.place).trim()) {
+      brideMembers.push(String(config.bride.place).trim());
+    }
     fillFamily("groom", {
       role: "Groom",
       person: groom,
       relation: groomParents.length ? "Son of" : "",
-      members: groomParents,
+      members: groomMembers,
     });
     fillFamily("bride", {
       role: "Bride",
       person: bride,
       relation: brideParents.length ? "Daughter of" : "",
-      members: brideParents,
+      members: brideMembers,
     });
   }
 
@@ -409,7 +441,7 @@
     copy.className = "home-block__copy";
     const eyebrow = document.createElement("p");
     eyebrow.className = "eyebrow";
-    eyebrow.textContent = "Mehendi at Home";
+    eyebrow.textContent = (place && place.label && String(place.label).trim()) || "Residence";
     const heading = document.createElement("h3");
     heading.textContent = place.name || "Home";
     const address = document.createElement("div");
